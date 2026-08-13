@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Split Screen</title>
+    <style>
+        *, *::before, *::after{
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+        }
+
+        .split-screen {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            min-height: 100vh;
+        }
+        .pane {
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            padding: 10px;
+        }
+        .pane-left {
+            background-color: aquamarine;
+        }
+        .pane-right {
+            background-color: rgb(4, 103, 70);
+        }
+
+    </style>
+</head>
+<body>
+    <main class="split-screen">
+        <section class="pane pane-left">
+            <h1>Left Panel</h1>
+        </section>
+        <section class="pane pane-right">
+            <h1>Right Panel </h1>
+        </section>
+    </main>
+</body>
+</html>
